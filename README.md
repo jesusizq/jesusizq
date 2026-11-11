@@ -4,14 +4,14 @@
 
 Senior Software Engineer with 10+ years building scalable backends and high performance systems. Deep expertise in Python backend services, complex C++ multithreaded systems and AI integration (LLM inference, semantic embeddings). Track record of owning end-to-end product stacks — from architecture decisions to production deployment.
 
-**4+ years 100% remotely for international teams across Europe and the US.**
+**4+ years 100% remotely for international teams across Europe and the US.** Currently Tech Lead at BSH Home Appliances (via Scalian) until January 2027.
 
 ## Featured Projects
 
 ### [Agent Desk](https://github.com/jesusizq/agent-desk)
-Run many AI coding agents in parallel without babysitting terminals. An agent stops the moment it needs a decision, and with several sessions open that question sits buried in some terminal while the work waits. Agent Desk tells you as soon as any session needs you and lets you answer right there, at your desk or from your phone, so agents keep working while you are away and your time goes into decisions, not into hunting through terminals. When they finish, you review what they delivered, screenshots included. Use it on your own machine, or reach it from your phone through your Tailscale network. Zero runtime dependencies, zero model tokens, nothing leaves your machine, provider-independent (Claude Code adapter today).
+Run many AI coding agents in parallel without babysitting terminals. Agent Desk shows every question your sessions ask and lets you answer from your desk or your phone, follow their sub-agents live and review what they deliver. Local, no cloud, zero runtime dependencies.
 
-**Tech:** TypeScript, Node.js, Claude Code hooks, VS Code extension, tmux, Tailscale
+**Tech:** TypeScript · Node.js (standard library only) · Claude Code hooks · VS Code extension · Tailscale
 
 ### [Event Integrator](https://github.com/jesusizq/event-integrator)
 Production-ready Python (Flask) microservice that aggregates, normalizes, and serves event data from external XML APIs. With async ingestion (Celery), Redis caching, and PostgreSQL storage. Designed for resilience: decouples reads from provider failures, ensures <50ms response times during heavy sync.
@@ -28,8 +28,6 @@ High-performance C++ geometry processing pipeline for 2D polygon triangulation. 
 ## Independent Products
 ### Derivio (closed source)
 B2B SaaS connecting psychology centers with verified external psychologists matched by therapeutic style. 3-layer matching pipeline combining deterministic scoring, LLM inference, and semantic embeddings — validated across 44 clinical scenarios.
-
-> **[derivio.app](https://derivio.app)**
 
 **Tech:** TypeScript, Next.js, MySQL, Docker, Claude API, Google Embeddings API, Stripe
 
@@ -48,6 +46,9 @@ Python (Flask) · REST APIs · PostgreSQL · MongoDB · Celery · RabbitMQ · LL
 **Systems & Performance**
 C++17/20 · HPC · Multithreading & Concurrency · Distributed Systems · GPU Acceleration · Performance Optimization · CMake
 
+**AI-assisted engineering**
+Claude Code · Parallel coding agents · Custom skills, rules and hooks
+
 **Infrastructure & Product**
 Docker · CI/CD · Linux · Nginx · Google Cloud · WebRTC · WebSockets · TypeScript · Next.js · Stripe
 
@@ -57,7 +58,7 @@ Docker · CI/CD · Linux · Nginx · Google Cloud · WebRTC · WebSockets · Typ
 - LinkedIn: [jesus-izquierdo-cubas](https://linkedin.com/in/jesus-izquierdo-cubas)
 - Email: [hello@jesusizquierdo.dev](mailto:hello@jesusizquierdo.dev)
 
-Available for remote and hybrid roles (Madrid). Open to full-time and contract.
+Available from February 2027 for remote, hybrid (Madrid) or relocation. Open to full-time and contract.
 
 ---
 
