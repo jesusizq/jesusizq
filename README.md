@@ -8,7 +8,9 @@ My technical background is in C++ and Python, although I work across the stack d
 
 I currently lead a software engineering team at BSH Home Appliances via Scalian, where I also design and implement application features. I've worked remotely with teams in Europe and the US since 2022.
 
-Outside work, I build and run my own products and explore how AI agents can help engineers build software more effectively.
+I've designed and built products independently, including a real-time 3D therapy platform and a tool for managing parallel AI coding sessions.
+
+**Available from February 2027 · Full-time employment or B2B contracts**
 
 [Portfolio](https://jesusizquierdo.dev) · [LinkedIn](https://linkedin.com/in/jesus-izquierdo-cubas) · [Email](mailto:hello@jesusizquierdo.dev)
 
@@ -32,11 +34,11 @@ A Python service that collects event listings from external XML feeds and serves
 
 Python · Flask · Celery · Redis · PostgreSQL · Docker
 
-## Independent products
+## Products I've built
 
 ### MiniaturZ · [Try the demo](https://miniaturz.com/playroom?demo)
 
-A therapist and patient can meet over video and move objects together in a shared 3D space. I built the real-time synchronization protocol, optimized 3D asset loading and integrated video calls and subscriptions.
+I independently designed and developed a platform where therapists and patients could meet over video and move objects together in a shared 3D space. I built the synchronization protocol, optimized 3D asset loading and integrated subscription billing.
 
 TypeScript · Three.js · Socket.IO · WebRTC · Stripe
 
@@ -48,6 +50,6 @@ TypeScript · Next.js · MySQL · Claude API · Google Embeddings API · Stripe
 
 ## Work with me
 
-Available from February 2027 for full-time or contract roles. Open to remote work, hybrid roles in Madrid or relocation.
+Open to remote work, hybrid roles in Madrid or relocation.
 
 Madrid, Spain · EU citizen · [hello@jesusizquierdo.dev](mailto:hello@jesusizquierdo.dev)
