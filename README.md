@@ -1,65 +1,53 @@
 # Jesús Izquierdo
 
-**Senior Software Engineer | Backend · C++ · Python · AI | Building products end-to-end**
+**Senior Software Engineer · Backend · Software Architecture · Product Development**
 
-Senior Software Engineer with 10+ years building scalable backends and high performance systems. Deep expertise in Python backend services, complex C++ multithreaded systems and AI integration (LLM inference, semantic embeddings). Track record of owning end-to-end product stacks — from architecture decisions to production deployment.
+I'm a software engineer based in Madrid with over a decade of experience building software products, from commercial applications and distributed backend systems to independent SaaS platforms.
 
-**4+ years 100% remotely for international teams across Europe and the US.** Currently Tech Lead at BSH Home Appliances (via Scalian) until January 2027.
+My technical background is in C++ and Python, although I work across the stack depending on what the product needs.
 
-## Featured Projects
+I currently lead a software engineering team at BSH Home Appliances via Scalian, where I also design and implement application features. I've worked remotely with teams in Europe and the US since 2022.
+
+Outside work, I build and run my own products and explore how AI agents can help engineers build software more effectively.
+
+[Portfolio](https://jesusizquierdo.dev) · [LinkedIn](https://linkedin.com/in/jesus-izquierdo-cubas) · [Email](mailto:hello@jesusizquierdo.dev)
+
+## Open-source projects
 
 ### [Agent Desk](https://github.com/jesusizq/agent-desk)
-Run many AI coding agents in parallel without babysitting terminals. Agent Desk shows every question your sessions ask and lets you answer from your desk or your phone, follow their sub-agents live and review what they deliver. Local, no cloud, zero runtime dependencies.
 
-**Tech:** TypeScript · Node.js (standard library only) · Claude Code hooks · VS Code extension · Tailscale
+I built Agent Desk to keep track of parallel AI coding sessions without switching between terminals. It brings questions, progress and completed work into one local dashboard. I can answer from my computer or phone and review what each agent delivers.
+
+TypeScript · Node.js · Claude Code hooks · VS Code extension · Tailscale
+
+### [Polygon Triangulation](https://github.com/jesusizq/2DPolygonTriangulator) · [Live demo](https://triangulator.jesusizquierdo.dev)
+
+Draw a polygon and see how it breaks down into triangles. The same C++ code runs on the server behind a REST API or directly in the browser through WebAssembly.
+
+C++ · WebAssembly · WebGL · CMake · Docker
 
 ### [Event Integrator](https://github.com/jesusizq/event-integrator)
-Production-ready Python (Flask) microservice that aggregates, normalizes, and serves event data from external XML APIs. With async ingestion (Celery), Redis caching, and PostgreSQL storage. Designed for resilience: decouples reads from provider failures, ensures <50ms response times during heavy sync.
 
-**Tech:** Python, Flask, Celery, Redis, PostgreSQL, Docker, Nginx
+A Python service that collects event listings from external XML feeds and serves them through a REST API. Background workers refresh the data independently, so the API can keep serving stored events when a provider goes offline.
 
-### [Polygon Triangulation](https://github.com/jesusizq/2DPolygonTriangulator)
-High-performance C++ geometry processing pipeline for 2D polygon triangulation. Microservice backend with REST API, WebAssembly compilation for browser-native execution, and interactive WebGL visualization. Fully containerized and tested.
+Python · Flask · Celery · Redis · PostgreSQL · Docker
 
-> **[Live demo](https://triangulator.jesusizquierdo.dev)**
+## Independent products
 
-**Tech:** C++, WebAssembly, WebGL, CMake, Docker
+### MiniaturZ · [Try the demo](https://miniaturz.com/playroom?demo)
 
-## Independent Products
-### Derivio (closed source)
-B2B SaaS connecting psychology centers with verified external psychologists matched by therapeutic style. 3-layer matching pipeline combining deterministic scoring, LLM inference, and semantic embeddings — validated across 44 clinical scenarios.
+A therapist and patient can meet over video and move objects together in a shared 3D space. I built the real-time synchronization protocol, optimized 3D asset loading and integrated video calls and subscriptions.
 
-**Tech:** TypeScript, Next.js, MySQL, Docker, Claude API, Google Embeddings API, Stripe
+TypeScript · Three.js · Socket.IO · WebRTC · Stripe
 
-### MiniaturZ (closed source)
-Real-time, multi-user 3D platform enabling therapists to replicate a specific clinical technique with their patients online. Custom WebSocket protocol for 3D state synchronization, WebRTC video, Stripe billing, containerized microservices with CI/CD. Solved rendering bottlenecks with custom asset preloading and KTX2/Draco compression.
+### Derivio
 
-> **[Try the demo](https://miniaturz.com/playroom?demo)**
+I designed and built a platform to help psychology practices find external psychologists whose therapeutic approach fits a referral. I combined scoring rules, language models and semantic embeddings and tested the matching logic against 44 clinical scenarios.
 
-**Tech:** WebGL/Three.js, Node.js, TypeScript, Docker, Nginx, Stripe
+TypeScript · Next.js · MySQL · Claude API · Google Embeddings API · Stripe
 
-## Tech Stack
+## Work with me
 
-**Backend & AI**
-Python (Flask) · REST APIs · PostgreSQL · MongoDB · Celery · RabbitMQ · LLM APIs · Embeddings · RAG
+Available from February 2027 for full-time or contract roles. Open to remote work, hybrid roles in Madrid or relocation.
 
-**Systems & Performance**
-C++17/20 · HPC · Multithreading & Concurrency · Distributed Systems · GPU Acceleration · Performance Optimization · CMake
-
-**AI-assisted engineering**
-Claude Code · Parallel coding agents · Custom skills, rules and hooks
-
-**Infrastructure & Product**
-Docker · CI/CD · Linux · Nginx · Google Cloud · WebRTC · WebSockets · TypeScript · Next.js · Stripe
-
-## 📫 Contact
-
-- Website: [jesusizquierdo.dev](https://jesusizquierdo.dev)
-- LinkedIn: [jesus-izquierdo-cubas](https://linkedin.com/in/jesus-izquierdo-cubas)
-- Email: [hello@jesusizquierdo.dev](mailto:hello@jesusizquierdo.dev)
-
-Available from February 2027 for remote, hybrid (Madrid) or relocation. Open to full-time and contract.
-
----
-
-<sub>Madrid, Spain · EU Citizen</sub>
+Madrid, Spain · EU citizen · [hello@jesusizquierdo.dev](mailto:hello@jesusizquierdo.dev)
