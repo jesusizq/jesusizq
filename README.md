@@ -18,9 +18,13 @@ I've designed and built products independently, including a real-time 3D therapy
 
 ### [Agent Desk](https://github.com/jesusizq/agent-desk)
 
-I built Agent Desk to keep track of parallel AI coding sessions without switching between terminals. It brings questions, progress and completed work into one local dashboard. I can answer from my computer or phone and review what each agent delivers.
+I built Agent Desk because I kept losing track of which coding session needed a decision. One local dashboard brings together questions and approval requests from parallel sessions. I can reply from my computer or phone and the answer goes back to the right terminal.
 
-TypeScript · Node.js · Claude Code hooks · VS Code extension · Tailscale
+- Designed a file and CLI protocol so each coding tool can connect through its own adapter. The Claude Code adapter uses hooks to report activity.
+- Linked sub-agent activity to Git branches and worktrees to show blocked tasks and changes ready for review.
+- Built interactive before-and-after comparisons and live previews so I can review results and send feedback directly to the session that produced them.
+
+TypeScript · Node.js (no runtime dependencies) · Git · VS Code extension · Tailscale
 
 ### [Polygon Triangulation](https://github.com/jesusizq/2DPolygonTriangulator) · [Live demo](https://triangulator.jesusizquierdo.dev)
 
